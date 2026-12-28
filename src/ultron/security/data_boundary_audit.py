@@ -1,4 +1,4 @@
-"""Application data-boundary diagnostics for Ultron.
+﻿"""Application data-boundary diagnostics for Ultron.
 
 The report builder intentionally limits itself to configuration values,
 environment-key presence, and file existence. It never reads private user
@@ -430,7 +430,7 @@ def build_data_boundary_report(
         builder.add(
             finding_id="config-root-error",
             status="fail",
-            title="Ultron home directory could not be resolved",
+            title="HANA home directory could not be resolved",
             potential_data_path="runtime state root -> local store checks",
             evidence=(
                 f"{error_type} while resolving Ultron home; path details were redacted"
@@ -445,7 +445,7 @@ def build_data_boundary_report(
         builder.add(
             finding_id="config-load-error",
             status="fail",
-            title="Ultron config could not be loaded",
+            title="HANA config could not be loaded",
             potential_data_path="config.toml -> data-boundary report",
             evidence=_truncate(config_error),
             recommendation=(
@@ -469,7 +469,7 @@ def build_data_boundary_report(
         builder.add(
             finding_id="config-file-missing",
             status="info",
-            title="Ultron config file was not found",
+            title="HANA config file was not found",
             potential_data_path="configuration defaults -> data-boundary report",
             evidence="config_loaded = false",
             recommendation=(

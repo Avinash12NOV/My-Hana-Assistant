@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+﻿import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ArrowLeft, AudioLines, ChevronRight, CircleHelp, ExternalLink, Heart, KeyRound, MessageSquareText, Monitor, Palette, type LucideIcon } from 'lucide-react';
 import { cloudNames, errorText, openKeyPage } from '../lib/brain';
 import type { PhoneLink } from '../lib/phone';
@@ -162,7 +162,7 @@ export function PhoneSettings(p: Props) {
               <label>
                 Voice engine
                 <select value={s.engine} onChange={(e) => update({ engine: e.target.value as Settings['engine'] })}>
-                  <option value="ultron">Ultron (deep, metallic)</option>
+                  <option value="ultron">HANA (deep, metallic)</option>
                   <option value="browser">Phone voice (instant)</option>
                   <option value="kokoro">Kokoro (your PC, about 3 s per sentence)</option>
                 </select>

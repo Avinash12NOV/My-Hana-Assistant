@@ -1,4 +1,4 @@
-"""Comparison page -- static cost comparison of local vs cloud inference."""
+﻿"""Comparison page -- static cost comparison of local vs cloud inference."""
 
 from __future__ import annotations
 
@@ -184,7 +184,7 @@ COMPARISON_HTML = """\
 <body>
 
 <div class="header">
-  <h1><span>Ultron</span> Cost Comparison</h1>
+  <h1><span>HANA</span> Cost Comparison</h1>
   <div class="nav">
     <a href="/dashboard">Dashboard</a>
     <a href="/comparison">Comparison</a>
@@ -257,7 +257,7 @@ COMPARISON_HTML = """\
     </div>
     <div class="calc-results">
       <div class="calc-card free">
-        <div class="cc-label">Ultron</div>
+        <div class="cc-label">HANA</div>
         <div class="cc-value">$0.00/mo</div>
       </div>
       <div class="calc-card cloud">

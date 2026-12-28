@@ -1,4 +1,4 @@
-"""FastAPI application factory for the Ultron API server."""
+﻿"""FastAPI application factory for the Ultron API server."""
 
 from __future__ import annotations
 
@@ -247,7 +247,7 @@ def create_app(
     )
 
     app = FastAPI(
-        title="Ultron API",
+        title="HANA API",
         description="OpenAI-compatible API server for Ultron",
         version="0.1.0",
     )

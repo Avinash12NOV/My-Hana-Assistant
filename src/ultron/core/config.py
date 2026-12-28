@@ -1,4 +1,4 @@
-"""Configuration loading, hardware detection, and engine recommendation.
+﻿"""Configuration loading, hardware detection, and engine recommendation.
 
 User configuration lives at ``~/.openjarvis/config.toml``.  ``load_config()``
 detects hardware, fills sensible defaults, then overlays any user overrides
@@ -1387,7 +1387,7 @@ class WhatsAppBaileysChannelConfig:
     """Per-channel config for WhatsApp via Baileys protocol."""
 
     auth_dir: str = ""  # Defaults to ~/.openjarvis/whatsapp_auth
-    assistant_name: str = "Ultron"
+    assistant_name: str = "HANA"
     assistant_has_own_number: bool = False
 
 

@@ -1,4 +1,4 @@
-// A server that is down answers every poll with a gateway error, and polling harder makes
+﻿// A server that is down answers every poll with a gateway error, and polling harder makes
 // it worse: the HUD backs off after a run of them and says so once, instead of filling the
 // console with the same failure (#236, "consecutive-502 backoff + one honest banner").
 // Kept out of the page so the counting is testable without a browser.
@@ -44,7 +44,7 @@ export function backoff(r: Refusal | null): number {
 /** What the banner says. No port number: the built HUD talks to its own origin, so the
  *  only thing we know for certain is which door to knock on next. */
 export const BANNER = {
-  title: 'Ultron’s server isn’t answering.',
-  hint: 'Check the tray icon, or run this in Ultron’s folder:',
+  title: 'HANA’s server isn’t answering.',
+  hint: 'Check the tray icon, or run this in HANA’s folder:',
   command: 'uv run ultron doctor',
 };

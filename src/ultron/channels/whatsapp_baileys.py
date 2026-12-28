@@ -1,4 +1,4 @@
-"""WhatsAppBaileysChannel -- bidirectional WhatsApp messaging via Baileys protocol.
+﻿"""WhatsAppBaileysChannel -- bidirectional WhatsApp messaging via Baileys protocol.
 
 Spawns a Node.js subprocess that runs the Baileys bridge (JSON-line protocol
 on stdio).  The bridge handles QR-code authentication, message sending, and
@@ -69,7 +69,7 @@ class WhatsAppBaileysChannel(BaseChannel):
         self,
         *,
         auth_dir: str = "",
-        assistant_name: str = "Ultron",
+        assistant_name: str = "HANA",
         assistant_has_own_number: bool = False,
         bus: Optional[EventBus] = None,
     ) -> None:
